@@ -1,3 +1,6 @@
+## Search for beats via text
+...
+
 ## Generate a table of all beats
 ![Interview Editor - Generate Table of All Beats](https://i.imgur.com/LJIP4I5.png)
 
