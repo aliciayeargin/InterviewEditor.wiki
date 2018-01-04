@@ -6,6 +6,7 @@
 
 ## [Introduction](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction)
 * [Purpose](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#purpose)
+* [Story beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#story-beats)
 * [Overview](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#overview)
 
 ***
