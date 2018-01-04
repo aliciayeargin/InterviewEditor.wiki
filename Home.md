@@ -1,10 +1,10 @@
 # Table of Contents
 
 ## [Introduction](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction)
-* [Purpose](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#Purpose)
-* [Overview](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#Overview)
+* [Purpose](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#purpose)
+* [Overview](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#overview)
 
-## How to Use
+## [How to Use](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use)
 * Create a new project
 * Add a beat
 * Set the beat type
