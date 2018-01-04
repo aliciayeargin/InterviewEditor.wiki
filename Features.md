@@ -1,5 +1,16 @@
 ## Search for beats via text
-...
+There is a search functionality in the tool that can find story beats based off of their text.
+
+![Interview Editor - Find](https://i.imgur.com/Wzj3haN.png)
+
+1. Enter the text to search for in the search box (located in the top right of the main editor window).
+2. Click the **Find** button to begin the search or press the **Enter** key.
+
+The tool pops up a window displaying a table of all the story beats that include what was searched for. Double clicking any of the cells in the table will load that beat into the main editor window.
+
+![Interview Editor - Results Found](https://i.imgur.com/wrS0qA4.png)
+
+Searches are case insensitive by default. They can be made case sensitive by changing the [Case sensitive search](https://github.com/aliciayeargin/InterviewEditor/wiki/Settings#case-sensitive-search) setting. (Edit > Settings > Case sensitive search)
 
 ## Generate a table of all beats
 The tool can generate a table showing all beats in the current file.
