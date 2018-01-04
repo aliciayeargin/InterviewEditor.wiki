@@ -3,7 +3,7 @@ There is a search functionality in the tool that can find story beats based off 
 
 ![Interview Editor - Find](https://i.imgur.com/Wzj3haN.png)
 
-1. Enter the text to search for in the search box (located in the top right of the main editor window).
+1. Enter the text to search for in the search box (located in the top right of the main editor window) by either clicking into it or by pressing **CTRL + F** to have the cursor dropped into the box.
 2. Click the **Find** button to begin the search or press the **Enter** key.
 
 The tool pops up a window displaying a table of all the story beats that include what was searched for. Double clicking any of the cells in the table will load that beat into the main editor window.
@@ -82,6 +82,7 @@ Here is a list of the currently supported keyboard shortcuts:
 * **CTRL + SHIFT + S** = Save as a new file.
 * **CTRL + O** = Open a file.
 * **CTRL + Q** = Exit the tool.
+* **CTRL + F** = Drops the cursor into the Find search box.
 * **CTRL + '+'** = Load the next beat.
 * **CTRL + '-'** = Load the previous beat.
 * **CTRL + 1** = Load the next beat listed for choice 1.
