@@ -1,8 +1,8 @@
 # Table of Contents
 
 ## [Introduction](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction)
-* Purpose
-* Overview
+* [Purpose](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#Purpose)
+* [Overview](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#Overview)
 
 ## How to Use
 * Create a new project
