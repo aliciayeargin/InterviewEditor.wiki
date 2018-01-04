@@ -1,14 +1,22 @@
+***
+
 # Table of Contents
+
+***
 
 ## [Introduction](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction)
 * [Purpose](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#purpose)
 * [Overview](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction#overview)
+
+***
 
 ## [How to Use](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use)
 * [Create a new project](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use#create-a-new-project)
 * [Add a beat](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use#add-a-beat)
 * [Set the beat type](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use#set-the-beat-type)
 * [Go to the next and previous beats](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use#go-to-the-next-and-previous-beats)
+
+***
 
 ## [Features](https://github.com/aliciayeargin/InterviewEditor/wiki/Features)
 * [Generate a table of all beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#generate-a-table-of-all-beats)
@@ -17,6 +25,10 @@
 * [Find all previous beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-previous-beats)
 * [Keyboard shortcuts](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#keyboard-shortcuts)
 
-## Settings
-* Prompt to save on exit
-* Case sensitive search
+***
+
+## [Settings](https://github.com/aliciayeargin/InterviewEditor/wiki/Settings)
+* [Prompt to save on exit](https://github.com/aliciayeargin/InterviewEditor/wiki/Settings#prompt-to-save-on-exit)
+* [Case sensitive search](https://github.com/aliciayeargin/InterviewEditor/wiki/Settings#case-sensitive-search)
+
+***
