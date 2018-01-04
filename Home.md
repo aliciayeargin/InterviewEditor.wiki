@@ -19,6 +19,7 @@
 ***
 
 ## [Features](https://github.com/aliciayeargin/InterviewEditor/wiki/Features)
+* [Search for beats via text](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#search-for-beats-via-text)
 * [Generate a table of all beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#generate-a-table-of-all-beats)
 * [Find all dead end beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-dead-end-beats)
 * [Find all orphaned beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-orphaned-beats)
