@@ -64,4 +64,18 @@ The tool pops up a window displaying a table of all previous beats. Double click
 ![Interview Editor - Table of All Previous Beats](https://i.imgur.com/2UsjPBf.png)
 
 ## Keyboard shortcuts
-...
+
+Here is a list of the currently supported keyboard shortcuts: 
+* **CTRL + N** = Create a new file.
+* **CTRL + S** = Save the current file.
+* **CTRL + SHIFT + S** = Save as a new file.
+* **CTRL + O** = Open a file.
+* **CTRL + Q** = Exit the tool.
+* **CTRL + '+'** = Load the next beat.
+* **CTRL + '-'** = Load the previous beat.
+* **CTRL + 1** = Load the next beat listed for choice 1.
+* **CTRL + 2** = Load the next beat listed for choice 2.
+* **CTRL + 3** = Load the next beat listed for choice 3.
+* **CTRL + T** = Load the table with all of the story beats listed.
+* **CTRL + P** = Load a table listing all of the previous story beats.
+* **F1** = Opens the wiki for the tool.
