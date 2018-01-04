@@ -3,4 +3,4 @@ The purpose of the tool is to create a text file with data for dialog that can b
 
 ## Overview
 
-![](https://i.imgur.com/7OKqFbc.png)
+![Interview Main Editor Window](https://i.imgur.com/nbGzSPC.png)
