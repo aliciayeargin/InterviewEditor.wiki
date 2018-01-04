@@ -3,6 +3,8 @@ There is a search functionality in the tool that can find story beats based off 
 
 ![Interview Editor - Find](https://i.imgur.com/Wzj3haN.png)
 
+Steps: 
+
 1. Enter the text to search for in the search box (located in the top right of the main editor window) by either clicking into it or by pressing **CTRL + F** to have the cursor dropped into the box.
 2. Click the **Find** button to begin the search or press the **Enter** key.
 
@@ -34,6 +36,8 @@ A "dead end" or "dead" beat is any beat that does not lead to another beat. The 
 
 ![Interview Editor - Find Dead End Beats](https://i.imgur.com/C4cQ5bS.png)
 
+Steps: 
+
 1. Click on **View** in the top menu.
 2. Click on **Find dead beats...**
 
@@ -46,6 +50,8 @@ The tool pops up a window displaying a table of all the dead beats. Double click
 An "orphaned" beat is any beat that does not have any beats leading to it. The tool can generate a list of orphaned beats to help in determining any potentially inaccessible dialog points. (Note: Starting points in dialog will technically be orphaned, so not all beats listed as orphaned are necessarily inaccessible.)
 
 ![Interview Editor - Find Orphaned Beats](https://i.imgur.com/Yjgj0ll.png)
+
+Steps: 
 
 1. Click on **View** in the top menu.
 2. Click on **Find orphaned beats...**
