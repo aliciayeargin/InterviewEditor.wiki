@@ -10,12 +10,12 @@
 * [Set the beat type](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use#set-the-beat-type)
 * [Go to the next and previous beats](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use#go-to-the-next-and-previous-beats)
 
-## Features
-* Generate a table of all beats
-* Find all dead end beats
-* Find all orphaned beats
-* Find all previous beats
-* Keyboard shortcuts
+## [Features](https://github.com/aliciayeargin/InterviewEditor/wiki/Features)
+* [Generate a table of all beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#generate-a-table-of-all-beats)
+* [Find all dead end beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-dead-end-beats)
+* [Find all orphaned beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-orphaned-beats)
+* [Find all previous beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-previous-beats)
+* [Keyboard shortcuts](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#keyboard-shortcuts)
 
 ## Settings
 * Prompt to save on exit
