@@ -1,6 +1,6 @@
 # Table of Contents
 
-## Introduction
+## [Introduction](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction)
 * Purpose
 * Overview
 
