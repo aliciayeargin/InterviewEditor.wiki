@@ -1,5 +1,7 @@
 ## Create a new project
 
+The first step in using the tool is to get a new file set up.
+
 ![Interview Editor - New File](https://i.imgur.com/hIjH59w.png)
 
 Menu method: 
@@ -11,20 +13,9 @@ Shortcut method:
 1. Press **CTRL + N**.
 2. Choose a location and name for the file and click **Save**.
 
-A new project with a default story beat is created.
+A new project with a default story beat is created. The tool requires that there be at least one beat in a project.
 
 ![Interview Editor - New File Created](https://i.imgur.com/aYUBYwa.png)
-
-## Add a beat
-![Interview Editor - Add Beat](https://i.imgur.com/T6tuM3d.png)
-
-Steps: 
-
-1. Click the '**+**' button next to the beat selection box.
-
-A new beat is added. The tool sets the beat to Narrative by default.
-
-![Interview Editor - New Beat Added](https://i.imgur.com/QVsTzOA.png)
 
 In the General section, there are five pieces of data that every story beat has, regardless of type: 
 1. **ID**: This is generated automatically by the tool so that it has a way of finding specific beats.
@@ -33,7 +24,24 @@ In the General section, there are five pieces of data that every story beat has,
 4. **Beat Type**: This sets the type of story beat, either Choice or Narrative.
 5. **Main Text**: This is the text that is displayed on screen for the players to see.
 
-## Set the beat type
+## Add a beat
+
+Most conversations have multiple bits of dialog to them, unless you're Ron Swanson. For all the non-Swansons, adding new beats is the next step in using the tool.
+
+![Interview Editor - Add Beat](https://i.imgur.com/T6tuM3d.png)
+
+Steps: 
+
+1. Click the '**+**' button next to the beat selection box.
+
+A new beat is added, which the tool sets to Narrative by default.
+
+![Interview Editor - New Beat Added](https://i.imgur.com/QVsTzOA.png)
+
+## Change the beat type
+
+The beat type can be easily changed at any time. 
+
 ![Interview Editor - Change Beat Type](https://i.imgur.com/hbw33xc.png)
 
 Steps: 
@@ -45,5 +53,5 @@ The UI will automatically update to enable or disable the necessary sections bas
 
 ![Interview Editor - Beat Type Changed](https://i.imgur.com/QCeRlUN.png)
 
-## Go to the next and previous beats
+## Set the next beat
 ...
