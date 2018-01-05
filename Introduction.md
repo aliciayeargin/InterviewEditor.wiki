@@ -20,3 +20,7 @@ There are several sections:
 * **Previous/Next**: These sections show which beat comes before/after the currently selected beat.
 * **Narrative**: This section contains specific information pertinent to the currently selected beat if it is a Narrative beat. (Example: The ID of the next beat.)
 * **Choice**: This section contains specific information pertinent to the currently selected beat if it is a Choice beat. (Example: The text for the choices and the IDs of the beats that the choices lead to next.)
+
+***
+
+### **Next Section**: [How to Use](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use)
