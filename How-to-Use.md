@@ -57,6 +57,8 @@ The UI will automatically update to enable or disable the necessary sections bas
 
 The next step in creating dialog is connecting beats together so that they can flow like a conversation would.
 
+### Narrative
+
 For a Narrative beat, this can be done in the section labeled "Narrative".
 
 ![Interview Editor - Narrative Next Beat](https://i.imgur.com/ILZdX1X.png)
@@ -83,3 +85,18 @@ After going to the next beat, the UI updates, and the beat that just had its nex
 A new beat can easily be created as the current beat's next beat by simply clicking the **New** button in the Narrative section.
 
 ![Interview Editor - New Next Narrative Beat](https://i.imgur.com/Ju0wReS.png)
+
+### Choice
+
+For a Choice beat, the process of adding a next beat is similar. There are just three more spots than in a Narrative beat.
+
+![Interview Editor - Next Beat for Choice Beat](https://i.imgur.com/7uk3m5C.png)
+
+Steps: 
+
+1. Click the drop down box labeled **Next** for one of the choices in the Choice section.
+2. Select the beat that you'd like to come after the currently selected beat if the player makes that choice.
+
+Similar to adding next beats for Narrative choices, the New button can be used to add a new beat as the next beat. There is also a New All button that will add new beats to all three choices.
+
+![Interview Editor - All New Next Beats for Choice Beat](https://i.imgur.com/iM4CU2y.png)
