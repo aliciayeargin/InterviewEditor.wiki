@@ -100,3 +100,7 @@ Steps:
 Similar to adding next beats for Narrative choices, the New button can be used to add a new beat as the next beat. There is also a New All button that will add new beats to all three choices.
 
 ![Interview Editor - All New Next Beats for Choice Beat](https://i.imgur.com/iM4CU2y.png)
+
+***
+
+### **Previous Section**: [Introduction](https://github.com/aliciayeargin/InterviewEditor/wiki/Introduction) | **Next Section**: [Features](https://github.com/aliciayeargin/InterviewEditor/wiki/Features)
