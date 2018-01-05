@@ -23,3 +23,7 @@ Steps:
 3. Click on **Case sensitive search**.
 
 Clicking on the setting toggles it on or off. The check mark next to the setting name indicates that case sensitivity in searches is enabled.
+
+***
+
+### **Previous Section**: [Features](https://github.com/aliciayeargin/InterviewEditor/wiki/Features)
