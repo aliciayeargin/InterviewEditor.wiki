@@ -97,3 +97,7 @@ Here is a list of the currently supported keyboard shortcuts:
 * **CTRL + T** = Load the table with all of the story beats listed.
 * **CTRL + P** = Load a table listing all of the previous story beats.
 * **F1** = Opens the wiki for the tool.
+
+***
+
+### **Previous Section**: [How to Use](https://github.com/aliciayeargin/InterviewEditor/wiki/How-to-Use) | **Next Section**: [Settings](https://github.com/aliciayeargin/InterviewEditor/wiki/Settings)
