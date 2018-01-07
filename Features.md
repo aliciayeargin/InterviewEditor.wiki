@@ -80,6 +80,20 @@ The tool pops up a window displaying a table of all previous beats. Double click
 
 ![Interview Editor - Table of All Previous Beats](https://i.imgur.com/2UsjPBf.png)
 
+## Find all unwritten beats
+
+The tool can show a list of all story beats that were created but didn't actually get written (i.e. they still have the default "NEW" text).
+
+![Interview Editor - Find unwritten beats](https://i.imgur.com/KQ0pBte.png)
+
+Steps: 
+1. Click on **View** in the top menu.
+2. Click on **Find unwritten beats...**
+
+![Interview Editor - Table of All Unwritten Beats](https://i.imgur.com/HwHAwuf.png)
+
+The tool pops up a window displaying a table of all unwritten beats. Double clicking any of the cells in the table will load that beat into the main editor window.
+
 ## Keyboard shortcuts
 
 Here is a list of the currently supported keyboard shortcuts: 
