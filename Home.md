@@ -25,6 +25,7 @@
 * [Find all dead end beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-dead-end-beats)
 * [Find all orphaned beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-orphaned-beats)
 * [Find all previous beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-previous-beats)
+* [Find all unwritten beats](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#find-all-unwritten-beats)
 * [Keyboard shortcuts](https://github.com/aliciayeargin/InterviewEditor/wiki/Features#keyboard-shortcuts)
 
 ***
